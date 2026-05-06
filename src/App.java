@@ -82,7 +82,7 @@ public class App {
                     }      
                     }   
                 } else if (opcion == 2) {
-                     System.out.println("Gracias por usar el progama");
+                     System.out.println("Gracias por usar el programa");
 
                 } else {
                     System.out.println("No se permiten valores de tipo letra");
